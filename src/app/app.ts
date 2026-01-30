@@ -7,5 +7,13 @@ import { Component, signal } from '@angular/core';
   styleUrl: './app.css'
 })
 export class App {
-  protected readonly title = signal('Ejercicio_1');
+ public title: string = 'Mi primera aplicación en Angular';
+ public counter :number =10;
+
+ variation(value: number): void {
+    this.counter += value;
+  }
+  reset (): void {
+    this.counter = 10;
+  }
 }
